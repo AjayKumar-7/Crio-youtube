@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-29T10:38:10Z" name="Test Suite for Buildout" finished-at="2025-11-29T10:38:57Z" duration-ms="47468">
+    <groups>
+    </groups>
+    <test started-at="2025-11-29T10:38:10Z" name="Test Cases for Buildout" finished-at="2025-11-29T10:38:57Z" duration-ms="47468">
+      <class name="demo.TestCases">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:demo.TestCases@665df3c6]" started-at="2025-11-29T16:08:10Z" name="startBrowser" finished-at="2025-11-29T16:08:15Z" duration-ms="5261" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testCase01()[pri:0, instance:demo.TestCases@665df3c6]" started-at="2025-11-29T16:08:15Z" name="testCase01" finished-at="2025-11-29T16:08:29Z" duration-ms="13672" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase01 -->
+        <test-method signature="testCase02()[pri:0, instance:demo.TestCases@665df3c6]" started-at="2025-11-29T16:08:29Z" name="testCase02" finished-at="2025-11-29T16:08:35Z" duration-ms="6615" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase02 -->
+        <test-method signature="testCase03()[pri:0, instance:demo.TestCases@665df3c6]" started-at="2025-11-29T16:08:35Z" name="testCase03" finished-at="2025-11-29T16:08:42Z" duration-ms="6253" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase03 -->
+        <test-method signature="testCase04()[pri:0, instance:demo.TestCases@665df3c6]" started-at="2025-11-29T16:08:42Z" name="testCase04" finished-at="2025-11-29T16:08:56Z" duration-ms="14114" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase04 -->
+        <test-method is-config="true" signature="endTest()[pri:0, instance:demo.TestCases@665df3c6]" started-at="2025-11-29T16:08:56Z" name="endTest" finished-at="2025-11-29T16:08:57Z" duration-ms="1530" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endTest -->
+      </class> <!-- demo.TestCases -->
+    </test> <!-- Test Cases for Buildout -->
+  </suite> <!-- Test Suite for Buildout -->
+</testng-results>
